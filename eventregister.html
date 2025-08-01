@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Event </title>
+</head>
+<body>
+    <h2>Event Register</h2>
+    <form action="register.php" method="post">
+    <label>Username:</label><br>
+    <input type="text" name="username" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" required><br><br>
+
+    
+    <label for="Sports">Sports</label>
+    <select id="Sports" name="Sports" required>
+        <option value="kho-kho">kho-kho </option>
+         <option value="vollyball">volly ball</option>
+          <option value="basket ball">basket ball</option>
+    </select>
+    <label for="Dance">Dance</label>
+    <select id="Dance" name="Dance" required>
+        <option value="group">Salsa</option>
+         <option value="Solo">solo</option>
+    </select>
+    
+    <button type = "submit"><center>Registet</center></button>
+</form>
+</body>
+</html>
